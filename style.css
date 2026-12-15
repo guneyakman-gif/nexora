@@ -475,3 +475,104 @@ footer p {
     flex-wrap: wrap;
   }
 }
+/* NEXORA FUNCTIONAL COMPONENTS */
+
+.game-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 28px 0;
+}
+
+.game-controls input,
+.game-controls select {
+  background: #151522;
+  color: #ffffff;
+  border: 1px solid #34344a;
+  border-radius: 12px;
+  padding: 14px 16px;
+  font: inherit;
+  outline: none;
+}
+
+.game-controls input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.game-controls select:focus,
+.game-controls input:focus {
+  border-color: #9b72ff;
+  box-shadow: 0 0 0 3px #9b72ff22;
+}
+
+.game-count {
+  color: #aaaac0;
+  margin-bottom: 18px;
+}
+
+.game-card {
+  overflow: hidden;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.game-card:hover {
+  transform: translateY(-5px);
+}
+
+.game-art {
+  min-height: 145px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 58px;
+  background: linear-gradient(135deg, #242044, #172b40);
+}
+
+.game-info {
+  padding: 20px;
+}
+
+.game-info h3 {
+  margin-bottom: 8px;
+}
+
+.game-info p {
+  color: #aaaac0;
+  line-height: 1.6;
+  margin: 7px 0;
+}
+
+.library-button {
+  margin-top: 14px;
+  padding: 11px 16px;
+  border: 0;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #8657ff, #5c8cff);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.library-button:hover {
+  opacity: 0.88;
+  transform: scale(1.03);
+}
+
+#libraryGrid > p,
+#gameGrid > p {
+  color: #aaaac0;
+  padding: 20px 0;
+}
+
+@media (max-width: 600px) {
+  .game-controls {
+    flex-direction: column;
+  }
+
+  .game-controls input,
+  .game-controls select {
+    width: 100%;
+  }
+}
